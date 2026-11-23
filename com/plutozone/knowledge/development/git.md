@@ -55,21 +55,21 @@ flowchart LR
 ```
 | 명령어 | 영역 | 기능 |
 | :--- | :--- | :--- |
-| `git init` | 저장소 초기화 | `현재 디렉터리를 Git 저장소로 초기화` |
-| `git status` | 작업 디렉터리 + 스테이징 영역 | `변경, 스테이징, 미추적 파일 및 브랜치 상태 등 확인` |
+| `git init` | 로컬 저장소 초기화 | `현재 디렉터리를 Git 저장소로 초기화`(git init . vs. git init &lt;folder&gt;) |
+| `git status` | 작업 디렉터리 등 | `작업 디렉토리, 스테이징 영역, 브랜치 상태 확인` |
 | git add &lt;file&gt; | 작업 디렉토리 → 스테이징 영역 | 지정한 파일의 변경 사항만 스테이징 영역에 등록 |
 | git add -u | 작업 디렉토리 → 스테이징 영역 | 추적 중인 파일의 변경 사항만 스테이징 영역에 등록(신규 파일 제외) |
-| `git add .` | 작업 디렉토리 → 스테이징 영역 | `작업 디렉토리의 변경 사항을 스테이징 영역에 등록(신규 파일 포함=모든)` |
+| `git add .` | 작업 디렉토리 → 스테이징 영역 | `작업 디렉토리의 변경 사항을 스테이징 영역에 등록(신규 파일 포함)` |
 | git restore &lt;file&gt; | 작업 디렉토리 ← 스테이징 영역 | 지정 파일만 작업 디렉터리 변경 취소(스테이징 영역에 저장된 내용으로 작업 디렉터리의 파일을 복원) |
 | `git restore .` | 작업 디렉토리 ← 스테이징 영역 | `모든 파일의 작업 디렉터리 변경 취소`(스테이징 영역에 저장된 내용으로 작업 디렉터리의 파일을 복원) |
 | git restore --staged &lt;file&gt; | 스테이징 영역 | 스테이징 영역에서 스테이징을 해제(작업 디렉터리의 변경 사항은 유지됨) |
 | git restore --source=HEAD --staged --worktree &lt;file&gt; | 작업 디렉토리 + 스테이징 영역 ← HEAD | 파일을 마지막 커밋 기준으로 복원(작업 디렉터리와 스테이징 영역를 HEAD 기준으로 복원) |
 | git commit -a | 작업 디렉토리 → 로컬 저장소 | 추적 중인 파일의 변경 사항을 자동으로 스테이징 영역에 등록 후 로컬 저장소에 기록(신규 파일 제외) |
-| git commit -am "메시지" | 작업 디렉토리 → 로컬 저장소 | 추적 중인 파일의 변경 사항을 자동으로 스테이징 영역에 등록 후 로컬 저장소에 기록(신규 파일 제외) + 메시지 |
+| git commit -am "메시지" | 작업 디렉토리 → 로컬 저장소 | 추적 중인 파일의 변경 사항을 자동으로 스테이징 영역에 등록 후 로컬 저장소에 기록`(신규 파일 제외)` + 메시지 |
 | `git commit -m "메시지"` | 스테이징 영역 → 로컬 저장소 | `스테이징 영역의 변경 사항을 로컬 저장소에 기록` + 메시지 |
 | `git push` | 로컬 저장소 → 원격 저장소 | `로컬 커밋을 원격 저장소로 전송` |
-| git fetch | 원격 저장소 → 로컬 저장소(정보만) | 원격의 변경 사항을 가져오지만 현재 작업 브랜치에는 통합하지 않음 |
-| `git pull` | 원격 저장소 → 로컬 저장소(통합) | `원격의 변경 사항을 가져오면서 현재 작업 브랜치에도 통합` |
+| git fetch | 원격 저장소 → 로컬 저장소 | 원격의 변경 사항을 가져오지만 현재 작업 브랜치에는 통합하지 않음 |
+| `git pull` | 원격 저장소 → 로컬 저장소(fetch + 통합) | `원격의 변경 사항을 가져오면서 현재 작업 브랜치에도 통합` |
 | git pull --rebase | 원격 저장소 → 로컬 저장소(rebase) | 원격의 변경 사항을 가져오면서 현재 작업 브랜치에도 재배치(Rebase) |
 | git pull --no-rebase | 원격 저장소 → 로컬 저장소(no-rebase) | 원격의 변경 사항을 가져오면서 현재 작업 브랜치에도 병합(Merge) |
 | `git diff` | 작업 디렉터리 ↔ 스테이징 영역 | `작업 디렉터리와 스테이징 영역 사이의 차이 확인` |
@@ -83,19 +83,10 @@ flowchart LR
 
 
 ```bash
-$ git init					# 저장소 초기화(=git init . vs. git init [FOLDER])
-$ git status				# show 작업 디렉토리 status
-$ git add [FILE]			# add [FILE] to 스테이징 영역
-$ git add .					# add all to 스테이징 영역
-$ git add src
-$ git commit				# create version(=history) with editor
-$ git commit -m "Message"	# create version(=history) with message
-$ git commit -am "Message"	# create version(=history) + add(except untracted) with message
 $ git log					# show version
 $ git log --stat			# show version statics
 $ git log -p				# show version with the changes(diffs)
-$ git diff					# show change
-$ git checkout  [ID]		# change the 작업 디렉토리 to a specific version(Checkout is to move HEAD=my version at current branch)
+$ git checkout [ID]			# change the 작업 디렉토리 to a specific version(Checkout is to move HEAD=my version at current branch)
 $ git reset					# 현재 버전 삭제
 $ git reset --hard [ID]		# 특정 버전 삭제
 $ git revert [ID]			# 현재 버전을 남기면서 신규 버전 생성
