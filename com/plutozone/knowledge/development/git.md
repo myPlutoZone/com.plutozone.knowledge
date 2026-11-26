@@ -53,6 +53,9 @@ flowchart LR
 	class L local
 	class R remote
 ```
+
+
+## Command
 | 명령어 | 영역 | 기능 |
 | :--- | :--- | :--- |
 | `git init` | 로컬 저장소 초기화 | `현재 디렉터리를 Git 저장소로 초기화`(git init . vs. git init &lt;folder&gt;) |
@@ -82,15 +85,14 @@ flowchart LR
 | `git switch <branch>` | 브랜치 | `지정한 브랜치로 전환` |
 
 
-```bash
-$ git log					# show version
-$ git log --stat			# show version statics
-$ git log -p				# show version with the changes(diffs)
-$ git checkout [ID]			# change the 작업 디렉토리 to a specific version(Checkout is to move HEAD=my version at current branch)
-$ git reset					# 현재 버전 삭제
-$ git reset --hard [ID]		# 특정 버전 삭제
-$ git revert [ID]			# 현재 버전을 남기면서 신규 버전 생성
-```
+## Etc
+- git log : show version
+- git log --stat : show version statics
+- git log -p: show version with the changes(diffs)
+- git checkout [ID]: change the 작업 디렉토리 to a specific version(Checkout is to move HEAD=my version at current branch)
+- git reset: 현재 버전 삭제
+- git reset --hard [ID]: 특정 버전 삭제
+- git revert [ID]: 현재 버전을 남기면서 신규 버전 생성
 
 
 ## Reference
