@@ -1,5 +1,4 @@
 # com.plutozone.knowledge
-
 > 본 문서는 정보기술(IT, Information Technology)에 대한 일부 기술적 사항을 소개한다.
 ***
 > 본 문서는 작성자의 주관에 의해 작성된 것이므로 인용 또는 적용 시 문제가 발생하여도 작성자에게는
