@@ -1,6 +1,6 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" trimDirectiveWhitespaces="true" %>
 {
-	"content": [
+	"items": [
 		{
 			"id": 1,
 			"title": "첫 번째 게시글입니다.",
