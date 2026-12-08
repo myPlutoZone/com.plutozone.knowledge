@@ -16,13 +16,13 @@
  * File			: Reference.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20240524151553][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20240524151553][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.syntax.type;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2024-05-24
  * <p>DESCRIPTION: Example of Reference Type(참조 타입)</p>

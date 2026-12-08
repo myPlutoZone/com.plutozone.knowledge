@@ -16,7 +16,7 @@
  * File			: AutoReservation.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20230826151339][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20230826151339][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.example;
 
@@ -37,7 +37,7 @@ import org.slf4j.LoggerFactory;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2023-08-26
  * <p>DESCRIPTION:</p>

@@ -17,7 +17,7 @@
  * Notes		:
  * History		: [NO][Programmer][Description]
  *				: [20170614133300][pluto#plutozone.com][CREATE: Initial Release]
- *				: [20250422225500][pluto#brightsoft.co.kr][REPORT: Class Names and Etc. have changed]
+ *				: [20250422225500][pluto#plutozone.com][REPORT: Class Names and Etc. have changed]
  */
 package com.plutozone.messenger;
 

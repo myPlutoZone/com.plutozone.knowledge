@@ -16,7 +16,7 @@
  * File			: CorsFilter.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20260914162843][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20260914162843][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.util.servlet;
 
@@ -30,7 +30,7 @@ import org.slf4j.LoggerFactory;
 import java.io.IOException;
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2026-09-14
  * <p>DESCRIPTION:</p>

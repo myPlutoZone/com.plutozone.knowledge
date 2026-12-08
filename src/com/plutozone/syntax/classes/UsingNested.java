@@ -16,13 +16,13 @@
  * File			: UsingNested.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20240603073513][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20240603073513][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.syntax.classes;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2024-06-03
  * <p>DESCRIPTION: 중첩 클래스(Nested Class) 사용법</p>

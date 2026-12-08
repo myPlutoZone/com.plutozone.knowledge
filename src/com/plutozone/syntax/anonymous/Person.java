@@ -16,13 +16,13 @@
  * File			: Person.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20240604234258][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20240604234258][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.syntax.anonymous;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2024-06-04
  * <p>DESCRIPTION:</p>

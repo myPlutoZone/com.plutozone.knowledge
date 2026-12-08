@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# [2025-04-22][pluto#brightsoft.co.kr][TODO-개선: Scheduled to be changed to runable JAR]
+# [2025-04-22][pluto#plutozone.com][TODO-개선: Scheduled to be changed to runable JAR]
 PRC_NM=com.plutozone.messenger.Server
 # PRC_VER=1.0.0
 

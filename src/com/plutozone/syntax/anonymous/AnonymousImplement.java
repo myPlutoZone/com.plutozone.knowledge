@@ -16,13 +16,13 @@
  * File			: AnonymousImplement.java
  * Notes		: 익명 구현 객체(재사용되지 않고 특정 위치에서 임시로 구현 클래스를 사용할 경우)
  * History		: [NO][Programmer][Description]
- *				: [20240604235239][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20240604235239][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.syntax.anonymous;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2024-06-04
  * <p>DESCRIPTION: 익명 구현 객체</p>

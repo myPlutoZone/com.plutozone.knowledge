@@ -16,13 +16,13 @@
  * File			: ForEach.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20230911172852][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20230911172852][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.syntax.control;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2023-09-11
  * <p>DESCRIPTION: Example of For Each</p>

@@ -16,12 +16,12 @@
  * File			: Hello.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20250408234317][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20250408234317][pluto#plutozone.com][CREATE: Initial Release]
  */
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2025-04-08
  * <p>DESCRIPTION:</p>

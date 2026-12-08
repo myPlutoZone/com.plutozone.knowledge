@@ -16,7 +16,7 @@
  * File			: CalculateSchedule.java
  * Notes		:
  * History		: [NO][Programmer][Description]
- *				: [20230817120414][pluto#brightsoft.co.kr][CREATE: Initial Release]
+ *				: [20230817120414][pluto#plutozone.com][CREATE: Initial Release]
  */
 package com.plutozone.example;
 
@@ -34,7 +34,7 @@ import java.util.Map;
 
 /**
  * @version 1.0.0
- * @author pluto#brightsoft.co.kr
+ * @author pluto#plutozone.com
  * 
  * @since 2023-08-17
  * <p>DESCRIPTION: 휴일이 제외된 시간(hour)을 일자(date) 그리고 기간(period)으로 계산(Calculate)</p>
@@ -106,7 +106,7 @@ public class CalculateSchedule {
 		/** 소요 일수 및 시작 일자와 종료 일자를 계산 */
 		for (int loop = 0; loop < countSubject; loop++) {
 			
-			// # Region [2023-08-17][pluto#brightsoft.co.kr][UPDATE: 소수점 있는 소요 일수 적용]
+			// # Region [2023-08-17][pluto#plutozone.com][UPDATE: 소수점 있는 소요 일수 적용]
 			arrDay[loop] = (float) (arrHour[loop] / 8.0);
 			// arrDay[loop] = arrHour[loop] / 8;
 			// # End region
@@ -114,7 +114,7 @@ public class CalculateSchedule {
 			/** 총 소요 시간 */
 			sumHour	+= arrHour[loop];
 			
-			// # Region [2023-08-17][pluto#brightsoft.co.kr][UPDATE: 포맷 적용 for 소요 일수]
+			// # Region [2023-08-17][pluto#plutozone.com][UPDATE: 포맷 적용 for 소요 일수]
 			System.out.print(String.format("%2s", loop + 1) + ". " + String.format("%32s", arrSubject[loop])
 					+ "\t: "
 					+ String.format("%4d", arrHour[loop]) + "시간("
