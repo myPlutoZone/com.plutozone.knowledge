@@ -2,12 +2,12 @@
  * YOU ARE STRICTLY PROHIBITED TO COPY, DISCLOSE, DISTRIBUTE, MODIFY OR USE THIS PROGRAM
  * IN PART OR AS A WHOLE WITHOUT THE PRIOR WRITTEN CONSENT OF PLUTOZONE.COM.
  * PLUTOZONE.COM OWNS THE INTELLECTUAL PROPERTY RIGHTS IN AND TO THIS PROGRAM.
- * COPYRIGHT (C) 2026 PLUTOZONE.COM ALL RIGHTS RESERVED.
+ * COPYRIGHT Â© 2026 PLUTOZONE.COM ALL RIGHTS RESERVED.
  *
- * ÇÏ±â ÇÁ·Î±×·¥¿¡ ´ëÇÑ ÀúÀÛ±ÇÀ» Æ÷ÇÔÇÑ ÁöÀûÀç»ê±ÇÀº plutozone.com¿¡ ÀÖÀ¸¸ç,
- * plutozone.comÀÌ ¸í½ÃÀûÀ¸·Î Çã¿ëÇÏÁö ¾Ê´Â »ç¿ë, º¹»ç, º¯°æ ¹× Á¦ 3ÀÚ¿¡ ÀÇÇÑ °ø°³, ¹èÆ÷´Â ¾ö°ÝÈ÷ ±ÝÁöµÇ¸ç
- * plutozone.comÀÇ ÁöÀûÀç»ê±Ç Ä§ÇØ¿¡ ÇØ´çµÈ´Ù.
- * Copyright (C) 2026 plutozone.com All Rights Reserved.
+ * ï¿½Ï±ï¿½ ï¿½ï¿½ï¿½Î±×·ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Û±ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ plutozone.comï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,
+ * plutozone.comï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Ê´ï¿½ ï¿½ï¿½ï¿½, ï¿½ï¿½ï¿½ï¿½, ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ 3ï¿½Ú¿ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½, ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ç¸ï¿½
+ * plutozone.comï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Ä§ï¿½Ø¿ï¿½ ï¿½Ø´ï¿½È´ï¿½.
+ * Copyright Â© 2026 plutozone.com All Rights Reserved.
  *
  *
  * Program		: com.plutozone.knowledge
@@ -50,7 +50,7 @@ void statement(cJSON* invoice, cJSON* plays)
 
 	cJSON* customer = cJSON_GetObjectItem(invoice, "customer");
 
-	printf("Ã»±¸ ³»¿ª (°í°´¸í: %s)\n", customer->valuestring);
+	printf("Ã»ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½: %s)\n", customer->valuestring);
 
 	cJSON* performances = cJSON_GetObjectItem(invoice, "performances");
 
@@ -97,7 +97,7 @@ void statement(cJSON* invoice, cJSON* plays)
 		}
 		else
 		{
-			printf("¾Ë ¼ö ¾ø´Â Àå¸£ : %s\n", type);
+			printf("ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½å¸£ : %s\n", type);
 			exit(1);
 		}
 
@@ -107,7 +107,7 @@ void statement(cJSON* invoice, cJSON* plays)
 		if (strcmp(type, "comedy") == 0)
 			volumeCredits += audience / 5;
 
-		printf("%s: $%.2f (%d¼®)\n",
+		printf("%s: $%.2f (%dï¿½ï¿½)\n",
 			name,
 			thisAmount / 100.0,
 			audience);
@@ -115,8 +115,8 @@ void statement(cJSON* invoice, cJSON* plays)
 		totalAmount += thisAmount;
 	}
 
-	printf("ÃÑ¾×: $%.2f\n", totalAmount / 100.0);
-	printf("Àû¸³ Æ÷ÀÎÆ®: %dÁ¡\n", volumeCredits);
+	printf("ï¿½Ñ¾ï¿½: $%.2f\n", totalAmount / 100.0);
+	printf("ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½Æ®: %dï¿½ï¿½\n", volumeCredits);
 }
 	
 int main(void)
@@ -126,7 +126,7 @@ int main(void)
 
 	if (playsJson == NULL || invoicesJson == NULL)
 	{
-		printf("JSON ÆÄÀÏÀ» ÀÐÀ» ¼ö ¾ø½À´Ï´Ù.\n");
+		printf("JSON ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ï´ï¿½.\n");
 		return 1;
 	}
 
@@ -135,7 +135,7 @@ int main(void)
 
 	if (plays == NULL || invoices == NULL)
 	{
-		printf("JSON ÆÄ½Ì ½ÇÆÐ\n");
+		printf("JSON ï¿½Ä½ï¿½ ï¿½ï¿½ï¿½ï¿½\n");
 		return 1;
 	}
 

@@ -166,7 +166,7 @@
 		<Context displayName="00.com.plutozone.knowledge" 
 			docBase="D:\Business\00.com.plutozone\00.com.plutozone.knowledge\WebContent" 
 			path="" 
-			workDir="D:\Business\00.com.plutozone\_dirWork\00.com.plutozone.knowledge" 
+			workDir="${user.home}\_dirWork\00.com.plutozone.knowledge" 
 			reloadable="true" />
       </Host>
     </Engine>
