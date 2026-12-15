@@ -49,4 +49,4 @@ Copyright © 2005 plutozone.com All Rights Reserved
 
 
 ## 5. Reference
-- Comment in only 개선(BETTER), 추가(INSERT), 결함(FAULT), 수정(UPDATE), 삭제(DELETE), 참고(REPORT), ... for Push
+- Comment in only 개선(BETTER), 추가(INSERT), 수정-결함(REPAIR), 수정(UPDATE), 삭제(DELETE), 참고(REPORT), ... for Push
