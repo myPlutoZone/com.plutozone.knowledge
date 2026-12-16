@@ -13,7 +13,7 @@
 	$ sudo apt install git						# 설치
 	$ git --version								# 버전 확인
 	$ git config --global user.name pluto		# 정보 등록(이름 및 이메일)
-	$ git config --global user.mail pluto@plutozone.com
+	$ git config --global user.mail pluto#plutozone.com
 	$ git config -l								# 정보 확인
 	$ cat ~/.gitconfig
 	$ git config --unset --global user.name		# 정보 삭제(또는 pico ~/.gitconfig)

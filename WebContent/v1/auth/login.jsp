@@ -2,8 +2,8 @@
 {
 	"accessToken": "JWT"
 	, "member": {
-		"id": 1
-		, "email": "pluto@plutozone.com"
-		, "name": "플루토"
+		"seqMbr": 1
+		, "email": "pluto#plutozone.com"
+		, "nmNick": "플루토#"
 	}
 }

@@ -48,7 +48,7 @@ fi
 # ---------------------------------------------------
 # Logging
 # ---------------------------------------------------
-# [2026-05-08][pluto@plutozone.com][REPORT: Always logging]
+# [2026-05-08][pluto#plutozone.com][REPORT: Always logging]
 # if [[ -n "$EMAIL_CONTENT" ]]; then
 	printf '%b' "$EMAIL_CONTENT" >> "$FILE_LOG"
 	# echo -e "$EMAIL_CONTENT" >> $FILE_LOG
