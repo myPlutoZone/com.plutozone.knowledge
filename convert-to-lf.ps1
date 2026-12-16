@@ -2,7 +2,7 @@
 $root = $PSScriptRoot
 
 # 변환할 확장자
-$extensions = @(".java", ".xml", ".properties")
+$extensions = @(".java", ".xml", ".properties", ".md")
 
 # 모든 하위 폴더 검색 및 변환
 Get-ChildItem -Path $root -Recurse -File -Force |
