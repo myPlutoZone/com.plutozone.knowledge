@@ -2,28 +2,22 @@
 
 
 ## Contents
-- Configuration
+- Recommended Settings After Configuring Eclipse
+- Configurations
 - Plug-in(Help > Install New Software)
 - Tips
 
 
-## Configuration
-- Text file encoding
-	- ...
-- Text file line delimiter(LF:`Unix` vs. CRLF:`Windows`)
-	- 워크스페이스 기본값 설정: Windows > Preferences > General > Workspace > ...
-	- 프로젝트 기본값 설정: Project > Properties > Resource > ...
-	- 이미 만든 파일 변환하기: File > ...
-- When an error called `"Downloading external resources is disabled."` occurs
-	```text
-	Tick off the option "download artifact javadoc" at Window > Preference > Maven
-	```
-- Workspace settings when starting Eclipse
-	```cmd
-	# 하기 파일에서 RECENT_WORKSPACES 값을 삭제 또는 변경
-	C:\> notepad.exe %ECLIPSE%\configuration\.settings\org.eclipse.ui.ide.prefs
-	```
-- Code Templates at Window > References > Java > Code Style > Code Templates > Code > New Java files
+## Recommended Settings After Configuring Eclipse(=Visual Studio Code or Intellij)
+- Display `Whitespace`
+- Text file `encoding`(UTF-8)
+	- 워크스페이스 기본값 설정(Windows > Preferences > General > Workspace > ...)
+	- 프로젝트 기본값 설정(Project > Properties > Resource > ...)
+- Text file `line delimiter`(LF:`Unix` vs. CRLF:`Windows`)
+	- 워크스페이스 기본값 설정(Windows > Preferences > General > Workspace > ...)
+	- 프로젝트 기본값 설정(Project > Properties > Resource > ...)
+	- 이미 만든 파일 변환하기(File > ...)
+- `Code Templates`(Window > References > Java > Code Style > Code Templates > Code > New Java files)
 	```java
 	/**
 	 * YOU ARE STRICTLY PROHIBITED TO COPY, DISCLOSE, DISTRIBUTE, MODIFY OR USE THIS DOCUMENT IN PART OR AS A WHOLE WITHOUT THE PRIOR WRITTEN CONSENT OF PLUTOZONE.COM.
@@ -55,6 +49,17 @@
 	 */
 	${typecomment}
 	${type_declaration}
+	```
+
+## Configurations
+- When an error called `"Downloading external resources is disabled."` occurs
+	```text
+	Tick off the option "download artifact javadoc" at Window > Preference > Maven
+	```
+- Workspace settings when starting Eclipse
+	```cmd
+	# 하기 파일에서 RECENT_WORKSPACES 값을 삭제 또는 변경
+	C:\> notepad.exe %ECLIPSE%\configuration\.settings\org.eclipse.ui.ide.prefs
 	```
 
 
