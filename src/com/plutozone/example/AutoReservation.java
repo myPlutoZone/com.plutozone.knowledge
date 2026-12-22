@@ -10,7 +10,7 @@
  * Copyright © 2023 plutozone.com All Rights Reserved.
  *
  *
- * Program		: com.plutozone.programming.java
+ * Program		: com.plutozone.knowledge
  * Description	:
  * Environment	: JRE 1.7 or more
  * File			: AutoReservation.java
@@ -57,7 +57,7 @@ public class AutoReservation {
 	private static boolean isRunPalace	= false;
 	
 	/**
-	 * @param args [파라미터들]
+	 * @param String[]
 	 * 
 	 * @since 2023-08-26
 	 * <p>DESCRIPTION:</p>
@@ -160,7 +160,7 @@ public class AutoReservation {
 	}
 	
 	/**
-	 * @param broswer [브라우저]
+	 * @param String(browser)
 	 * 
 	 * @since 2023-08-26
 	 * <p>DESCRIPTION:</p>
@@ -217,8 +217,8 @@ public class AutoReservation {
 	}
 	
 	/**
-	 * @param dayOfWeek [요일]
-	 * @param dateReservation [예약일]
+	 * @param int(dayOfWeek)
+	 * @param String(dateReservation)
 	 * @return boolean
 	 * 
 	 * @since 2023-08-26
@@ -359,7 +359,7 @@ public class AutoReservation {
 	}
 	
 	/**
-	 * @param datetimeFormat [날짜/시간 형식]
+	 * @param String(datetimeFormat: 날짜/시간 형식)
 	 * @return String
 	 * 
 	 * @since 2023-08-30
@@ -376,8 +376,8 @@ public class AutoReservation {
 	}
 	
 	/**
-	 * @param dateBase [기준 일자]
-	 * @param day [소요 일수]
+	 * @param String(dateBase: 기준 일자)
+	 * @param int(day: 소요 일수)
 	 * @throws Exception
 	 * @return String
 	 * 

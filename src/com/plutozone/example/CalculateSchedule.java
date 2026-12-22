@@ -10,7 +10,7 @@
  * Copyright © 2023 plutozone.com All Rights Reserved.
  *
  *
- * Program		: com.plutozone.programming.java
+ * Program		: com.plutozone.knowledge
  * Description	: The program calculates the training schedule based on the time given to subjects.
  * Environment	: JRE 1.7 or more
  * File			: CalculateSchedule.java
@@ -63,7 +63,7 @@ public class CalculateSchedule {
 							};
 	
 	/**
-	 * @param args [파라미터]
+	 * @param String[]
 	 * 
 	 * @since 2023-08-17
 	 * <p>DESCRIPTION:</p>
@@ -196,9 +196,9 @@ public class CalculateSchedule {
 	}
 	
 	/**
-	 * @param dateEndRemainHour [이전 과목의 남은 시간]
-	 * @param dateStart [시작 일자]
-	 * @param hour [소요 시간]
+	 * @param int(dateEndRemainHour: 이전 과목의 남은 시간)
+	 * @param String(dateStart: 시작 일자)
+	 * @param int(hour: 소요 시간)
 	 * @return Map<String, Integer>
 	 * @throws Exception 
 	 * 
@@ -242,8 +242,8 @@ public class CalculateSchedule {
 	}
 	
 	/**
-	 * @param dateBase [기준 일자]
-	 * @param day [일]
+	 * @param String(dateBase: 기준 일자)
+	 * @param int(day: 일)
 	 * @throws ParseException
 	 * @return int
 	 * 
@@ -353,8 +353,8 @@ public class CalculateSchedule {
 	}
 	
 	/**
-	 * @param dateBase [기준 일자]
-	 * @param day [소요 일수]
+	 * @param String(dateBase: 기준 일자)
+	 * @param int(day: 소요 일수)
 	 * @throws Exception
 	 * @return String
 	 * 

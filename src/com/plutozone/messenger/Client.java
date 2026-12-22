@@ -10,7 +10,7 @@
  * Copyright © 2017 plutozone.com All Rights Reserved.
  *
  *
- * Program		: com.plutozone.util
+ * Program		: com.plutozone.knowledge
  * Description	:
  * Environment	: JRE 1.7 or more
  * File			: MessageClient.java
@@ -89,7 +89,8 @@ public class Client extends Frame implements Runnable, ActionListener, WindowLis
 	}
 	
 	/**
-	 * @param port [포트]
+	 * @param String(ip)
+	 * @param int(port)
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>
@@ -138,7 +139,7 @@ public class Client extends Frame implements Runnable, ActionListener, WindowLis
 	}
 	
 	/**
-	 * @param mode [모드]
+	 * @param boolean(mode: 모드)
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>

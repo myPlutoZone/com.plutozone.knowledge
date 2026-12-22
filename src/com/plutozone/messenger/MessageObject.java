@@ -10,7 +10,7 @@
  * Copyright © 2017 plutozone.com All Rights Reserved.
  *
  *
- * Program		: com.plutozone.util
+ * Program		: com.plutozone.knowledge
  * Description	:
  * Environment	: JRE 1.7 or more
  * File			: MessageObject.java
