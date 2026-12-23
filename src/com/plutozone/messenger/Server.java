@@ -13,7 +13,7 @@
  * Program		: com.plutozone.knowledge
  * Description	:
  * Environment	: JRE 1.7 or more
- * File			: MessageServer.java
+ * File			: Server.java
  * Notes		:
  * History		: [NO][Programmer][Description]
  *				: [20170614133200][pluto#plutozone.com][CREATE: Initial Release]

@@ -45,9 +45,9 @@ class MessageObject implements Serializable {
 	protected int control;
 	
 	/**
-	 * @param control [상태]
-	 * @param name [이름]
-	 * @param message [메시지]
+	 * @param int(control: 상태)
+	 * @param String(name: 이름)
+	 * @param String(message: 메시지)
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>

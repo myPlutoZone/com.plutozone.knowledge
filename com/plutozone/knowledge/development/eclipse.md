@@ -9,7 +9,6 @@
 
 
 ## Recommended Settings After Configuring Eclipse(=Visual Studio Code or Intellij)
-- Display `Whitespace`
 - Text file `encoding`(UTF-8)
 	- 워크스페이스 기본값 설정(Windows > Preferences > General > Workspace > ...)
 	- 프로젝트 기본값 설정(Project > Properties > Resource > ...)
@@ -17,6 +16,9 @@
 	- 워크스페이스 기본값 설정(Windows > Preferences > General > Workspace > ...)
 	- 프로젝트 기본값 설정(Project > Properties > Resource > ...)
 	- 이미 만든 파일 변환하기(File > ...)
+- Show whitespace characters
+- Colors and Fonts
+- User defined dictionary
 - `Code Templates`(Window > References > Java > Code Style > Code Templates > Code > New Java files)
 	```java
 	/**

@@ -43,10 +43,12 @@ public class UsingAnonymousImplement {
 		// 익명 객체 매개값 사용
 		anonymousImplement.method2(
 			new RemoteControl() {
+				
 				@Override
 				public void turnOn() {
 					System.out.println("SmartTV를 켭니다.");
 				}
+				
 				@Override
 				public void turnOff() {
 					System.out.println("SmartTV를 끕니다.");

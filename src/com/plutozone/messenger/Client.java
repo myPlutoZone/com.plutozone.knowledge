@@ -13,7 +13,7 @@
  * Program		: com.plutozone.knowledge
  * Description	:
  * Environment	: JRE 1.7 or more
- * File			: MessageClient.java
+ * File			: Client.java
  * Notes		:
  * History		: [NO][Programmer][Description]
  *				: [20170614133300][pluto#plutozone.com][CREATE: Initial Release]
@@ -201,7 +201,7 @@ public class Client extends Frame implements Runnable, ActionListener, WindowLis
 	}
 	
 	/**
-	 * @param actionEvent [액션 이벤트]
+	 * @param ActionEvent
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>
@@ -266,7 +266,7 @@ public class Client extends Frame implements Runnable, ActionListener, WindowLis
 	}
 	
 	/**
-	 * @param windowEvent [윈도우 이벤트]
+	 * @param WindowEvent
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>
@@ -306,7 +306,7 @@ public class Client extends Frame implements Runnable, ActionListener, WindowLis
 	}
 	
 	/**
-	 * @param messageObject [메시지 객체]
+	 * @param MessageObject
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>

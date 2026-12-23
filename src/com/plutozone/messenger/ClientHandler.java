@@ -53,7 +53,7 @@ class ClientHandler extends Thread {
 	protected ObjectOutputStream objectOutputStream;
 	
 	/**
-	 * @param client [클라이언트]
+	 * @param Socket
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>
@@ -108,7 +108,7 @@ class ClientHandler extends Thread {
 	}
 	
 	/**
-	 * @param messageObject [메시지 객체]
+	 * @param MessageObject
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>
@@ -133,7 +133,7 @@ class ClientHandler extends Thread {
 	}
 	
 	/**
-	 * @param clientHandler [클라이언트 핸들러]
+	 * @param ClientHandler
 	 * 
 	 * @since 2017-06-14
 	 * <p>DESCRIPTION:</p>
