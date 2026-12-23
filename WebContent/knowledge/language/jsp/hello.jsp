@@ -6,7 +6,7 @@
 	<title>Hello JSP</title>
 </head>
 <body>
-	<h1>Hello, World!</h1>
+	<h1>Hello, JSP!</h1>
 	<%
 		String name = "홍길동";
 		out.println("<p>안녕하세요, " + name + "님!</p>");
