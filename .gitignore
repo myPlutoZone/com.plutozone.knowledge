@@ -1,6 +1,9 @@
 /resource/Firefox Setup 116.0.3.exe
 /resource/google-chrome-114-0-5735-106.zip
+
 /WebContent/knowledge/service/map/mapFull.html
 /WebContent/knowledge/service/map/mapSmall.html
-/WebContent/WEB-INF/classes/
+
 /WebContent/WEB-INF/conf/autoReservation.properties
+
+/WebContent/WEB-INF/classes/
