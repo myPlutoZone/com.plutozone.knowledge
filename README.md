@@ -29,10 +29,9 @@ Copyright © 2005 plutozone.com All Rights Reserved
 
 
 ## 3. Open Source
-- [com.plutozone.knowledge](https://github.com/myPlutoZone/com.plutozone.knowledge "IT 기술 문서")
 - [com.plutozone.openMalls](https://github.com/myPlutoZone/com.plutozone.openMalls "Spring Web and MariaDB for Manager + Product + Member + Membership + Message + ...")
-- [com.plutozone.demo.springBoot](https://github.com/myPlutoZone/com.plutozone.demo.springBoot "Demo for SpringBoot by IntelliJ + Maven")
-- [com.plutozone.demo.spring](https://github.com/myPlutoZone/com.plutozone.demo.spring "Demo for Spring + Maven")
+- [com.plutozone.demo.springBoot](https://github.com/myPlutoZone/com.plutozone.demo.springBoot "Demo for Spring Boot by IntelliJ + Maven")
+- [com.plutozone.demo.spring](https://github.com/myPlutoZone/com.plutozone.demo.spring "Demo for Spring Web + Maven")
 - [com.plutozone.demo.react](https://github.com/myPlutoZone/com.plutozone.demo.react "Demo for React")
 
 
