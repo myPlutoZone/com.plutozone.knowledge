@@ -34,21 +34,8 @@
 	.content { flex-direction: column;}
 	.content nav { flex-basis: 100%;}
 	.content aside {display: none;}
-
-	table:not(.notBlock),
-	thead:not(.notBlock),
-	tbody:not(.notBlock),
-	th:not(.notBlock),
-	td:not(.notBlock),
-	tr:not(.notBlock) {
-		display: block;
-	}
-
-	tr:not(.notBlock) {
-		border-bottom: 1px solid #616161;
-	}
-
-	td:not(.notBlock) {
-		padding: 3px 3px 3px 0px !important;
-	}
+	
+	table:not(.notBlock), thead:not(.notBlock), tbody:not(.notBlock), 	th:not(.notBlock), td:not(.notBlock), tr:not(.notBlock) {display: block;}
+	tr:not(.notBlock) {border-bottom: 1px solid #616161;}
+	td:not(.notBlock) {padding: 3px 3px 3px 0px !important;}
 }

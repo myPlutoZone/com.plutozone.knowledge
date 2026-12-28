@@ -4,67 +4,25 @@
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale-1.0" />
 	<style>
-		.container {
-			display: flex;
-			flex-direction: column;
-		}
-
-		header {
-			border-bottom: 1px solid gray;
-			padding-left: 20px;
-		}
-
-		footer {
-			border-top: 1px solid gray;
-			padding: 20px;
-			text-align: center;
-		}
-
-		.content {
-			display: flex;
-		}
-
-		.content nav {
-			border-right: 1px solid gray;
-		}
-
-		.content aside {
-			border-left: 1px solid gray;
-		}
-
+		.container {display: flex; flex-direction: column;}
+		
+		header {border-bottom: 1px solid gray; padding-left: 20px;}
+		footer {border-top: 1px solid gray; padding: 20px; text-align: center;}
+		
+		.content {display: flex;}
+		.content nav {border-right: 1px solid gray;}
+		.content aside {border-left: 1px solid gray;}
+		
+		nav, aside {flex-basis: 150px; flex-shrink: 0;}
+		main {padding: 10px;}
+		
 		@media(max-width: 500px) {
-			.content {
-				flex-direction: column;
-			}
-
-			.content nav,
-			.content aside {
-				border: none;
-				flex-basis: auto;
-			}
-
-			main {
-				order: 0;
-			}
-
-			nav {
-				order: 1;
-			}
-
-			aside {
-				order: 2;
-				display: none;
-			}
-		}
-
-		nav,
-		aside {
-			flex-basis: 150px;
-			flex-shrink: 0;
-		}
-
-		main {
-			padding: 10px;
+			.content {flex-direction: column;}
+			.content nav, .content aside {border: none; flex-basis: auto;}
+			
+			main {order: 0;}
+			nav {order: 1;}
+			aside {order: 2; display: none;}
 		}
 	</style>
 </head>
