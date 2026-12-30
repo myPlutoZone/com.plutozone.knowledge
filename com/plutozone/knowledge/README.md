@@ -9,14 +9,15 @@
 01. [Fundamental of IT Education ... 정보기술 교육의 기본](./fundamental/README.md "교육 목표와 네트워크와 프로그래밍 및 데이터베이스에 대한 기본 등")
 02. [OS ....................................... 운영 체제](#2-os)
 03. [Language ........................... 프로그래밍 언어](#3-language)
-04. [Development ................................... 개발](#4-development)
-05. [Database .............................. 데이터베이스](#5-database)
+04. [Development ................................... 개발](#4-overview-of-development)
+05. [Database .............................. 데이터베이스](#5-overview-of-database)
 06. [Middleware ................................ 미들웨어](#6-middleware)
 07. [AI(ML + DL) .............................. 인공 지능](./ai/README.md "AI 기본 등")
-08. [Management ..... 시스템과 서비스에 대한 관리 및 정책](#8-management)
+08. [Management ..... 시스템과 서비스에 대한 관리 및 정책](#8-overview-of-management)
 09. [Utility ................................... 유틸리티](./utility/README.md "유틸리티와 툴들")
 10. [Troubleshooting .......................... 문제 해결](#10-troubleshooting)
 11. [Online Course .......................... 온라인 강의](#11-online-course)
+12. [Etc ........................................... 기타](#12-etc)
 
 
 ## 1. [Fundamental of IT Education](./fundamental/README.md "정보기술 교육의 기본")
@@ -40,14 +41,15 @@
 - [Laravel](./language/laravel.md)
 - [Node.js](./language/nodejs.md)
 - [Python](./language/python.md)
+- [React](./language/react.md)
 - [Spring](./language/spring.md)
 - [Spring Boot](./language/springboot.md)
 - [Vue.js](./language/vuejs.md)
 
 
-## 4. Development
-- [Overview of Development](./development/README.md "개발 표준 가이드 등")
+## 4. [Overview of Development](./development/README.md "개발 표준 가이드 등")
 - [AWS(Amazon Web Service)](./development/cloud/aws.md)
+- [Android](./development/android.md)
 - [Clean Code](./development/cleanCode.md)
 - **[Command](./development/command.md)**
 - [Eclipse](./development/eclipse.md)
@@ -59,10 +61,10 @@
 - [Refactoring](./development/refactoring.md)
 - [Solution by Open Source](./development/solutionByOpens.md)
 - [Oracle Virtual Box](./development/virtualbox.md)
+- [MicroSoft Visual Studio Code](./development/vscode.md)
 
 
-## 5. Database
-- [Overview of Database](./database/README.md "데이터베이스 개론 등")
+## 5. [Overview of Database](./database/README.md "데이터베이스 개론 등")
 - [HeidiSQL.html](./database/heidiSQL.html "HeidiSQL에 저장된 DB 접속 암호를 복호화")
 - [MariaDB](./database/mariadb.md)
 - [Oracle](./database/oracle.md)
@@ -81,8 +83,7 @@
 ## 7. [AI(ML + DL)](./ai/README.md "인공 지능")
 
 
-## 8. Management
-- [Overview of Management](./management/README.md "관리 개론 등")
+## 8. [Overview of Management](./management/README.md "관리 개론 등")
 - [Forensic](./management/forensic.md)
 - [Log](./management/log.md)
 - [Term](./management/term.md)
@@ -105,3 +106,8 @@
 - https://boostcourse.org
 - https://kdata.or.kr
 - https://kosta.or.kr
+
+
+## 12. Etc
+- [e-Commerce](./etc/e-commerce.md)
+- [RPA UiPath](./etc/rpa.md)
