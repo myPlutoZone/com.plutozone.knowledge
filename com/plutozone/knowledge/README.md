@@ -19,12 +19,15 @@
 11. [Online Course .......................... 온라인 강의](#11-online-course)
 
 
+## 1. [Fundamental of IT Education](./fundamental/README.md "정보기술 교육의 기본")
+
+
 ## 2. OS
 - [DNS(Domain Name Service)](./os/dns.md)
 - [Linux](./os/linux.md)
 - [Rocky](./os/rocky.md)
 - [Ubuntu](./os/ubuntu.md)
-- [Micosoft Windows](./os/windows.md)
+- [Microsoft Windows](./os/windows.md)
 
 
 ## 3. Language
@@ -75,11 +78,17 @@
 - [Apache Tomcat](./middleware/tomcat.md)
 
 
+## 7. [AI(ML + DL)](./ai/README.md "인공 지능")
+
+
 ## 8. Management
 - [Overview of Management](./management/README.md "관리 개론 등")
 - [Forensic](./management/forensic.md)
 - [Log](./management/log.md)
 - [Term](./management/term.md)
+
+
+## 9. [Utility](./utility/README.md "유틸리티와 툴들")
 
 
 ## 10. Troubleshooting
