@@ -15,10 +15,9 @@
 07. [AI(ML + DL) .............................. 인공 지능](./ai/README.md "AI 기본 등")
 08. [Management ..... 시스템과 서비스에 대한 관리 및 정책](#8-overview-of-management)
 09. [Utility ................................... 유틸리티](./utility/README.md "유틸리티와 툴들")
-10. [Troubleshooting .......................... 문제 해결](#10-troubleshooting)
+10. [Etc ........................................... 기타](#10-etc)
 11. [Online Course .......................... 온라인 강의](#11-online-course)
-12. [Etc ........................................... 기타](#12-etc)
-
+12. [Troubleshooting .......................... 문제 해결](#12-troubleshooting)
 
 ## 1. [Fundamental of IT Education](./fundamental/README.md "정보기술 교육의 기본")
 
@@ -92,12 +91,9 @@
 ## 9. [Utility](./utility/README.md "유틸리티와 툴들")
 
 
-## 10. Troubleshooting
-- Network
-	- 리소스(예: Socket client = serverSocket.accept())를 닫지(예: client.close())하지 않은 상태를 확인하는 방법
-- Database
-	- 선착순 응모 이벤트에서 DB가 다운(단, Network와 Application의 가용성은 문제 없다고 가정함)되어도 응모 정보를 저장할 수 있는 방법(예: P사 Event)
-	- 읽기 전용의 Application이 DB가 다운되어도 Application이 정상 동작하게 하는 방법(예: M사 M/G)
+## 10. Etc
+- [e-Commerce](./etc/e-commerce.md)
+- [RPA UiPath](./etc/rpa.md)
 
 
 ## 11. Online Course
@@ -108,6 +104,9 @@
 - https://kosta.or.kr
 
 
-## 12. Etc
-- [e-Commerce](./etc/e-commerce.md)
-- [RPA UiPath](./etc/rpa.md)
+## 12. Troubleshooting
+- Network
+	- 리소스(예: Socket client = serverSocket.accept())를 닫지(예: client.close())하지 않은 상태를 확인하는 방법
+- Database
+	- 선착순 응모 이벤트에서 DB가 다운(단, Network와 Application의 가용성은 문제 없다고 가정함)되어도 응모 정보를 저장할 수 있는 방법(예: P사 Event)
+	- 읽기 전용의 Application이 DB가 다운되어도 Application이 정상 동작하게 하는 방법(예: M사 M/G)

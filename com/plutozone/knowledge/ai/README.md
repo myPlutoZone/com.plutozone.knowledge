@@ -12,11 +12,9 @@
 
 
 ## 1. Overview
-- 프롬프트(잘 묻기) vs. 컨텍스트(자료 제공) vs. 하네스(통합 환경) vs. 에이전트(자체 동작)
-- Vibe Coding
-	- `JaRVIS`(`J`ust `a` `R`eally `V`ery `I`ntelligent `S`ystem)
-	- Prompt vs. Context vs. Harness Engineering
-	- Cursor + Stitch + Playwright by Vibe Coding
+- AI vs. `JARVIS`(`J`ust `A` `R`ather `V`ery `I`ntelligent `S`ystem: 그저 꽤나 매우 지능적인 시스템) vs. LLM vs. M/L and D/L
+- Prompt(프롬프트: 잘 묻기) vs. Context(컨텍스트: 자료 제공) vs. Harness(하네스: 통합 환경) vs. Agent(에이전트: 자체 동작)
+- Vibe Coding(예: Cursor for 코딩 + Stitch for 디자인 + Playwright for 검증)
 
 
 ## 2. Fundamental
