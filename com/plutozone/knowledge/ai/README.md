@@ -14,7 +14,10 @@
 ## 1. Overview
 - AI vs. `JARVIS`(`J`ust `A` `R`ather `V`ery `I`ntelligent `S`ystem: 그저 꽤나 매우 지능적인 시스템) vs. LLM vs. M/L and D/L
 - Prompt(프롬프트: 잘 묻기) vs. Context(컨텍스트: 자료 제공) vs. Harness(하네스: 통합 환경) vs. Agent(에이전트: 자체 동작)
-- Vibe Coding(예: Cursor for 코딩 + Stitch for 디자인 + Playwright for 검증)
+- Vibe(바이브: 느낌 또는 분위기) Coding(예: Cursor for 코딩 + Stitch for 디자인 + Playwright for 검증)
+	- 사람이(Who) 인공지능의 도움으로(How) 코드를 작성(What)하는 행위 by 안드레카파시 at 트위터 포스트 in 2025년 2월 3일
+	- AI가 도와 주는 소프트웨어 개발 기술 by Andrej Karpathy in February 2025
+- RPA(복잡하고 반복적인 일 자동화) vs. Vibe Coding(자연어로 일 처리) vs. MCPs(일을 위해 약속도 잡고 전화도 걸고 알려도 준다.)
 
 
 ## 2. Fundamental
